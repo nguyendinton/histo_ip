@@ -1,0 +1,16 @@
+Time resolution is 1 ps
+Note: T1 ngau nhien: xong, tong = 2000, loi tich luy = 0
+Time: 60535 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+Note: T2 cung bin: xong, tong = 2040, loi tich luy = 0
+Time: 62065 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+Note: T3 en=0: xong, tong = 2040, loi tich luy = 0
+Time: 62645 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+Note: T4 clear: xong, tong = 0, loi tich luy = 0
+Time: 63155 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+Note: T4 sau clear: xong, tong = 2, loi tich luy = 0
+Time: 63545 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+Note: T5 bao hoa: dung (bin7 = 15, sat = 1)
+Time: 64175 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+Note: ===== TAT CA TEST DEU DAT =====
+Time: 64175 ns  Iteration: 0  Process: /tb_histo_core/stim  File: C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd
+$finish called at time : 64175 ns : File "C:/Users/User/Documents/HeThongNhung/histo_ip/sim/tb_histo_core.vhd" Line 156

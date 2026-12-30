@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="histo_app" location="C:/Users/User/Documents/HeThongNhung/histo_vitis/histo_app" platform="C:/Users/User/Documents/HeThongNhung/histo_vitis/system_wrapper/export/system_wrapper/system_wrapper.xpfm" platformUID="xilinx:arty-a7-35::0.0(custom)" systemProject="histo_app_system" sysConfig="system_wrapper" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="59c9b64e9ec888cd3a2e6b46b2026b1d">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.80867851">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.1514910716" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>
